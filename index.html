@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Arcade Galáxia</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+
+<div class="container">
+    <header>
+        <h1>Galaxy Cat A</h1>
+        <p>Escolha seu jogo e divirta-se!</p>
+    </header>
+
+    <section class="games">
+        <!-- Jogo 2 primeiro -->
+        <div class="game-card">
+            <h2>Neon Runner 🌈</h2>
+            <div class="buttons">
+                <button onclick="alert('Tutorial: use ↑ e ↓ para mover o Nyan Cat')">Tutorial</button>
+                <button onclick="location.href='game2/index.html'">Jogar</button>
+            </div>
+        </div>
+
+        <!-- Jogo 1 depois -->
+        <div class="game-card">
+            <h2>Galaxy Cat 🚀</h2>
+            <div class="buttons">
+                <button onclick="alert('Tutorial: use ↑ e ↓ para mover o foguete')">Tutorial</button>
+                <button onclick="location.href='game1/index.html'">Jogar</button>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="bg.js"></script>
+</body>
+</html>
